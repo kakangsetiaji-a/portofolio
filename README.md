@@ -1,4 +1,4 @@
-# Space Portfolio
+# Portofolio Dyral
 
 Website portfolio personal dengan tema dark mode luar angkasa, dibangun dengan React + Vite, Tailwind CSS, dan Framer Motion.
 
