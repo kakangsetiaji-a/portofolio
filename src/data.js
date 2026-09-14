@@ -89,6 +89,6 @@ export const techStack = [
 export const socials = [
   { label: 'Instagram', href: 'https://www.instagram.com/dyral_.s?igsi=ZmduYjN3dmZybHNj/' },
   { label: 'Telegram', href: 'https://t.me/' },
-  { label: 'GitHub', href: 'https://github.com/' },
+  { label: 'GitHub', href: 'https://github.com/kakangsetiaji-a/' },
   { label: 'TikTok', href: 'https://www.tiktok.com/' },
 ]
