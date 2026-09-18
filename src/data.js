@@ -1,7 +1,7 @@
 export const roles = ['Penetration Testing', 'Cyber Security',]
 
 export const profile = {
-  name: 'Dyral setiawan',
+  name: 'Dyral Setiawan',
   tagline:
   '" I am an ethical hacking specializing in web application security dan infastruktur jaringan. mencari celah keamanan, mengeksploitasi kelemahan, dan menutup kembali sebelum sistem Anda sebelum menjadi target ransomware. Because code leaks, and I catch them" ',
   location: 'Bandung, Indonesia',
